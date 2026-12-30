@@ -67,7 +67,7 @@ Test set: 19,461 reviews.
 airline-sentiment-analysis/
 ├── README.md
 ├── images/                                  ← charts used in this README
-└── notebooks/
+└── Notebooks/
     ├── 01_scraping_and_preprocessing.ipynb  ← Skytrax scraping, cleaning, NLP preprocessing
     ├── 02_eda.ipynb                         ← exploratory data analysis
     └── 03_modelling.ipynb                   ← Part A, comparative analysis, Part B, XAI
